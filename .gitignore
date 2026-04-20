@@ -420,6 +420,8 @@ FodyWeavers.xsd
 # Huestoms
 .dev/**
 claude.md
+appsettings.json
+appsettings.development.json    
 
 # Animather — frontend
 src/client/dist/
