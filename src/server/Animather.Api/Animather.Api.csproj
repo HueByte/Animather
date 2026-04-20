@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>Animather.Api</RootNamespace>
+    <AssemblyName>Animather.Api</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Animather.Domain\Animather.Domain.csproj" />
+    <ProjectReference Include="..\Animather.Application\Animather.Application.csproj" />
+    <ProjectReference Include="..\Animather.Infrastructure\Animather.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

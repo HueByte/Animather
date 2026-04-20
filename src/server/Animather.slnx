@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Animather.Api/Animather.Api.csproj" />
+  <Project Path="Animather.Application/Animather.Application.csproj" />
+  <Project Path="Animather.Domain/Animather.Domain.csproj" />
+  <Project Path="Animather.Infrastructure/Animather.Infrastructure.csproj" />
+</Solution>

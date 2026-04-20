@@ -416,3 +416,20 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Huestoms
+.dev/**
+claude.md
+
+# Animather — frontend
+src/client/dist/
+src/client/.vite/
+src/client/*.tsbuildinfo
+
+# Animather — Python
+src/samples/.venv/
+src/samples/venv/
+*.pyc
+__pycache__/
+
+# Animather — server build outputs already covered by VS .gitignore above
